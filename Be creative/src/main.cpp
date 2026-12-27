@@ -20,7 +20,6 @@ void setup() {
   strip.setBrightness(50);
   strip.show();
   pinMode(LOUDSPEAKER_PIN, OUTPUT);
-  SerialBT.write(Serial.read());
 }
 
 void loop() {

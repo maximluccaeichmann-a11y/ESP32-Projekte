@@ -2,6 +2,8 @@
 
 Kleine ESP32-Projekte mit PlatformIO und dem Arduino-Framework (Board: `esp32dev`).
 
+Die Projekte sind im Rahmen eines Uni-Projekts entstanden.
+
 | Ordner | Beschreibung | Pins |
 | --- | --- | --- |
 | `Christmas_Maxim` | NeoPixel-Streifen (10 LEDs) in schnell wechselnden Zufallsfarben | LEDs: 13 |
